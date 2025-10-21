@@ -8,14 +8,24 @@
 </head>
 
 <body>
-  <header>
-    <h1>Herdeiros do Futuro</h1>
-    <nav>
-      <a href="index.html">Início</a> |
-      <a href="projetos.html">Projetos</a> |
-      <a href="cadastro.html">Cadastro</a>
-    </nav>
-  </header>
+<header>
+  <h1>Herdeiros do Futuro</h1>
+  <nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <ul class="menu">
+      <li><a href="index.html">Início</a></li>
+      <li class="submenu">
+        <a href="projetos.html">Projetos ▼</a>
+        <ul class="submenu-content">
+          <li><a href="#">Projetos Ativos</a></li>
+          <li><a href="#">Projetos Concluídos</a></li>
+        </ul>
+      </li>
+      <li><a href="cadastro.html">Cadastro</a></li>
+    </ul>
+  </nav>
+</header>
+
 
   <main>
     <section>
@@ -48,5 +58,6 @@
   <footer>
     <p>© 2025 Herdeiros do Futuro - Todos os direitos reservados.</p>
   </footer>
+<script src="script.js"></script>
 </body>
 </html>
